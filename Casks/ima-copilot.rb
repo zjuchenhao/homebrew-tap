@@ -1,8 +1,8 @@
 cask "ima-copilot" do
-  version "2.6.20,5395"
+  version "2.6.21,5411"
 
   url "https://app-dl.ima.qq.com/mac_channel/ima.copilot_universal_1018_#{version.csv.first}_#{version.csv.second}.dmg"
-  sha256 "5c58ab1c4e543013e11eaa4f19fb3f9be2fe10585fe0ebe0abc11ab3956d3c4d"
+  sha256 "aab7cf0d9ffd147940558fd6b74134707b7ddbb7a24bb0e1584d63ce939c7d9d"
 
   name "ima.copilot"
   desc "AI-powered knowledge base and productivity workspace"
