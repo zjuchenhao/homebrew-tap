@@ -1,13 +1,13 @@
 cask "winc" do
-  version "0.2.145"
+  version "0.2.441"
 
   on_arm do
     url "https://github.com/DEEIX-AI/Winc/releases/download/v#{version}/Winc-#{version}-macos-arm64.dmg"
-    sha256 "cd28c607f4ac78f3dfc5f70f3ffb73b8e8b39d6bd61bd960e43ed3eb3c582d4a"
+    sha256 "8b52bcf02887c7d96a75841d54755038eec89dd25ca0fc000ca2a25de9f39b1a"
   end
   on_intel do
     url "https://github.com/DEEIX-AI/Winc/releases/download/v#{version}/Winc-#{version}-macos-x64.dmg"
-    sha256 "fdf19a70903be787e373d62d85d147bd48430592e938dc50de7eca3be9129d90"
+    sha256 "4881e53fd49a861ca6a514bf103c0acbf57a8f9152f1deae9b6a9373490a4bd9"
   end
 
   name "Winc"
