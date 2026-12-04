@@ -1,11 +1,11 @@
 cask "rex-beta" do
-  version "1.0.0,2256"
+  version "1.0.0,2275"
 
   # Preview channel. `.../preview/latest.dmg` is the same artifact as this
   # versioned file (identical bytes/sha256), but only the versioned URL is
   # immutable, so pin to it and let `livecheck` find new builds.
   url "https://blob.superlogical.com/public/rex-app/preview/Rex-#{version.csv.first}-#{version.csv.second}.dmg"
-  sha256 "024abb4793da0335d41c4ec73093f9679eeb290c71fa874e0bea996dbc71f5d5"
+  sha256 "6c3919eec1b5cca825a98fcbbcc49369d9663ae091cf3ec81db4a14d40a46dbd"
 
   name "Rex Beta"
   desc "Terminal multiplexer and workspace for coding agents (beta channel)"
