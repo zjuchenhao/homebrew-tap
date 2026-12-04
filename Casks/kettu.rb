@@ -1,13 +1,13 @@
 cask "kettu" do
-  version "0.1.47"
+  version "0.1.49"
 
   on_arm do
     url "https://github.com/KettuAI/Kettu/releases/download/v#{version}/Kettu-#{version}-arm64.dmg"
-    sha256 "d8f2fa427478246594de102603d9fa40ecd0fb9167acf859dea6893091f821ff"
+    sha256 "5bd039e2eaf995c2463cf531d8965f91973c8d1a161a0524df71d192ebfe6c46"
   end
   on_intel do
     url "https://github.com/KettuAI/Kettu/releases/download/v#{version}/Kettu-#{version}-x64.dmg"
-    sha256 "ee2de22bdf95950879e0d552a3eb931950a49a4cd18689028025150556e9d94c"
+    sha256 "ff39f7f0ddf9695e640a82d6a723c7a5cfba01aa5acb8b7a443f1449d8f45c20"
   end
 
   name "Kettu"
