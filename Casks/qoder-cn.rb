@@ -1,13 +1,13 @@
 cask "qoder-cn" do
-  version "0.6.6"
+  version "0.6.8"
 
   on_arm do
     url "https://static.qoder.com.cn/qoder-app/releases/#{version}/Qoder-CN-mac-arm64.zip"
-    sha256 "2b4fdfa69222c6d5249a20b66bd85b3d816caee4a73f73e59412330e4fcf50bb"
+    sha256 "5c5a6140a2047c64c867b598a9cf10295eec870edfc3de6bae6187a1576d0b56"
   end
   on_intel do
     url "https://static.qoder.com.cn/qoder-app/releases/#{version}/Qoder-CN-mac-x64.zip"
-    sha256 "16e3c3f3bc57171ac57e9c7efb1f3fea0e9b60db2fdc87390d9edf9d75db6cd1"
+    sha256 "d669477e80c641789452091e6b59cab82b5f4d00228c82b995a44563b2451980"
   end
 
   name "Qoder CN"
