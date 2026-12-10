@@ -1,13 +1,13 @@
 cask "kimi-code-app" do
-  version "1.6.1"
+  version "1.7.0"
 
   on_arm do
     url "https://cdn.kimi.com/kimi-code/desktop/download/KimiCode-mac-arm64.dmg"
-    sha256 "6808ef9eed33f60261f7918c32d7c3a6f5fb950c5420753d0d46e51b6a268bff"
+    sha256 "11afcc1d46fc29f608b4461ee159a7e63dbf7f8cd4f156b0cb36138c2ce85f54"
   end
   on_intel do
     url "https://cdn.kimi.com/kimi-code/desktop/download/KimiCode-mac-x64.dmg"
-    sha256 "8c403dd0df96e89e1d591b270f3fabf4a5bdc1eaa937510a02cd09c25f3b9247"
+    sha256 "93dea2f20ba0c39b0d11233fb614474165b87ec42302b7dae708a3d5be950dcf"
   end
 
   name "Kimi Code"
