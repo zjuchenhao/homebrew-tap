@@ -1,8 +1,8 @@
 cask "tokenremain" do
-  version "1.5.3,50"
+  version "1.5.4,51"
 
   url "https://github.com/Carstin520/token-remain/releases/download/v#{version.csv.first}/TokenRemain-#{version.csv.first}-#{version.csv.second}.dmg"
-  sha256 "14dce8808f3ee256494b8228d1cdd69b7c8448d4962a3f4301ceeab46edd5f82"
+  sha256 "5c829ef8a0b5dfedf4c3b71179e216b16c7f84bdd09828a043a9037a7639b704"
 
   name "TokenRemain"
   desc "Privacy-first macOS menu bar app for tracking AI coding quotas, reset times, token usage, and costs"
