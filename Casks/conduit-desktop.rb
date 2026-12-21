@@ -1,8 +1,8 @@
 cask "conduit-desktop" do
-  version "0.18.3"
+  version "1.0.0"
 
   url "https://github.com/advenimus/conduit-desktop/releases/download/v#{version}/Conduit-#{version}-arm64.dmg"
-  sha256 "af76bcba77c2a7584e71e2bc0ae0c655eccf00bdd6bf8ed922ae3fd37c378446"
+  sha256 "ec5f78678b3cac8777f5da5d58263405a48fdb5d309e480e41be93f293afc73d"
 
   name "Conduit"
   desc "Remote connection manager for SSH, RDP, VNC and web sessions with MCP support"
