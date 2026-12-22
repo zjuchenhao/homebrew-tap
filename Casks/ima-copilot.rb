@@ -24,8 +24,6 @@ cask "ima-copilot" do
     end
   end
 
-  auto_updates true
-
   depends_on macos: :monterey
 
   app "ima.copilot.app"
